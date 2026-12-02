@@ -1,0 +1,192 @@
+[
+  {
+    "question": "What courses are offered?",
+    "answer": "The institute offers undergraduate and postgraduate programmes. Please check the official college website or admission office for the current course list and approved intake.",
+    "category": "Courses",
+    "keywords": [
+      "courses",
+      "programs",
+      "branches",
+      "degrees"
+    ]
+  },
+  {
+    "question": "How can I apply for admission?",
+    "answer": "For admission, review the eligibility criteria and current admission notifications, complete the required application process, and submit the requested documents. Confirm the current process with the official admission office.",
+    "category": "Admissions",
+    "keywords": [
+      "admission",
+      "apply",
+      "application",
+      "enrolment"
+    ]
+  },
+  {
+    "question": "What is the admission eligibility?",
+    "answer": "Eligibility depends on the programme and applicable university or regulatory rules. Check the latest official admission brochure for the exact subject, marks and entrance-exam requirements.",
+    "category": "Admissions",
+    "keywords": [
+      "eligibility",
+      "qualification",
+      "criteria",
+      "marks"
+    ]
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Commonly requested documents may include qualifying examination marksheets, transfer or migration certificate (if applicable), identity proof, photographs, and category or domicile certificates where applicable. Confirm the final checklist with the admission office.",
+    "category": "Admissions",
+    "keywords": [
+      "documents",
+      "certificate",
+      "marksheet",
+      "proof"
+    ]
+  },
+  {
+    "question": "Where is the college located?",
+    "answer": "Please add your institute's verified postal address in data/knowledge_base.json before presenting this chatbot as college-specific.",
+    "category": "Contact",
+    "keywords": [
+      "address",
+      "location",
+      "where",
+      "campus"
+    ]
+  },
+  {
+    "question": "How can I contact the college?",
+    "answer": "Please add the verified phone number, email address and official website in data/knowledge_base.json. Do not rely on unverified contact details.",
+    "category": "Contact",
+    "keywords": [
+      "contact",
+      "phone",
+      "email",
+      "website",
+      "number"
+    ]
+  },
+  {
+    "question": "What are the college timings?",
+    "answer": "College and department timings can vary by semester and timetable. Please check the latest notice or contact the department office.",
+    "category": "Campus",
+    "keywords": [
+      "timings",
+      "hours",
+      "schedule",
+      "time"
+    ]
+  },
+  {
+    "question": "Is hostel facility available?",
+    "answer": "Hostel availability, fees and rules should be confirmed with the college hostel office. Add verified hostel details to the knowledge base for accurate answers.",
+    "category": "Facilities",
+    "keywords": [
+      "hostel",
+      "accommodation",
+      "stay",
+      "room"
+    ]
+  },
+  {
+    "question": "Is transport facility available?",
+    "answer": "Transport routes, availability and fees may change. Please contact the college transport office for the latest information.",
+    "category": "Facilities",
+    "keywords": [
+      "transport",
+      "bus",
+      "route",
+      "vehicle"
+    ]
+  },
+  {
+    "question": "How can I pay fees?",
+    "answer": "Fee amount, payment modes and deadlines depend on the programme and academic year. Refer to the latest official fee notice or accounts office.",
+    "category": "Fees",
+    "keywords": [
+      "fees",
+      "fee",
+      "payment",
+      "amount",
+      "installment"
+    ]
+  },
+  {
+    "question": "Where can I find the academic calendar?",
+    "answer": "The academic calendar is generally published through official college or university notices. Use the latest approved calendar for examination and holiday dates.",
+    "category": "Academics",
+    "keywords": [
+      "calendar",
+      "academic",
+      "holiday",
+      "dates"
+    ]
+  },
+  {
+    "question": "How do I get examination information?",
+    "answer": "For examination forms, schedules, admit cards and results, check the official university examination portal and college notices.",
+    "category": "Examinations",
+    "keywords": [
+      "exam",
+      "examination",
+      "timetable",
+      "result",
+      "admit card"
+    ]
+  },
+  {
+    "question": "What is the library facility?",
+    "answer": "Library services, opening hours and borrowing rules are managed by the library. Confirm current timings and membership rules with library staff.",
+    "category": "Facilities",
+    "keywords": [
+      "library",
+      "books",
+      "reading",
+      "borrow"
+    ]
+  },
+  {
+    "question": "How can I get a scholarship?",
+    "answer": "Scholarship eligibility and application dates depend on the scheme. Check the relevant government scholarship portal and the college scholarship section for current instructions.",
+    "category": "Scholarships",
+    "keywords": [
+      "scholarship",
+      "financial aid",
+      "stipend",
+      "grant"
+    ]
+  },
+  {
+    "question": "Who should I contact for placement information?",
+    "answer": "For placement drives, eligibility, training and recruiter updates, contact the Training and Placement Cell and follow its official announcements.",
+    "category": "Placements",
+    "keywords": [
+      "placement",
+      "job",
+      "companies",
+      "training",
+      "recruitment"
+    ]
+  },
+  {
+    "question": "Thank you",
+    "answer": "You're welcome! Feel free to ask another question about admissions, academics, facilities or campus services.",
+    "category": "General",
+    "keywords": [
+      "thanks",
+      "thank you",
+      "great"
+    ]
+  },
+  {
+    "question": "Hello",
+    "answer": "Hello! Welcome to the College Enquiry Chatbot. Ask me about admissions, courses, fees, facilities, examinations or placements.",
+    "category": "General",
+    "keywords": [
+      "hi",
+      "hello",
+      "hey",
+      "good morning"
+    ]
+  }
+]

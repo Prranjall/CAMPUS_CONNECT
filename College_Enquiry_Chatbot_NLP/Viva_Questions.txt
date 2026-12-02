@@ -1,0 +1,45 @@
+CAMPUSCONNECT — QUICK VIVA PREPARATION
+
+1. What is NLP?
+Natural Language Processing is a field of AI that enables computers to process and work with human language.
+
+2. What is a chatbot?
+A chatbot is software that interacts with users through text or voice and provides responses.
+
+3. What type of chatbot is this?
+It is a retrieval-based FAQ chatbot. It selects an answer from stored data; it does not generate new answers.
+
+4. What is tokenization?
+Breaking text into smaller units such as words or tokens.
+
+5. What is stop-word removal?
+Removing common words that may contribute less to text matching, such as “the”, “is” and “a”.
+
+6. What is TF-IDF?
+A numerical weighting method that represents how important a word is in a document relative to a collection of documents.
+
+7. What is cosine similarity?
+A measure of similarity between two vectors based on the cosine of the angle between them. A higher value indicates a closer match.
+
+8. Why use cosine similarity?
+It compares the user's query vector with FAQ vectors and helps identify the closest question.
+
+9. What is a threshold?
+A minimum similarity score. Below it, the chatbot returns a fallback instead of a potentially irrelevant answer.
+
+10. What is the dataset?
+A JSON file containing questions, answers, categories and keywords.
+
+11. Why Streamlit?
+It allows us to build a simple interactive Python web application quickly.
+
+12. Is it generative AI?
+No. It is retrieval-based and returns predefined answers from the knowledge base.
+
+13. What are its limitations?
+Limited FAQ coverage, sensitivity to wording, no live database integration, and dependence on verified data.
+
+14. How can it be improved?
+Add more verified FAQs, multilingual support, an admin interface, approved APIs and advanced semantic embeddings.
+
+IMPORTANT: Similarity score is not a confidence probability. Do not claim perfect accuracy or live college integration.
